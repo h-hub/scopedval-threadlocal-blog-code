@@ -1,0 +1,35 @@
+### 
+
+POST localhost:8080/auth/login HTTP/1.1
+Accept: application/json
+Content-Type: application/json
+
+{
+  "password": "test",
+  "username": "bar"
+}
+
+
+### 
+
+POST localhost:8080/auth/register HTTP/1.1
+Accept: application/json
+Content-Type: application/json
+
+{
+  "password": "test",
+  "username": "bar"
+}
+
+
+### 
+
+POST localhost:8080/auth/settings HTTP/1.1
+Accept: application/json
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJiYXIiLCJpYXQiOjE3NjgyNTYyMDMsImV4cCI6MTc2ODM0MjYwM30.u4tE57hgK-O0NHG1hITqNDGuvEPzRs9MlXJHAE5GocA
+Content-Type: application/json
+
+{
+  "test": "test"
+}
